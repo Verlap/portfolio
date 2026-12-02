@@ -77,11 +77,10 @@ Colors, fonts and reusable patterns (`btn-primary`, `card`, `tag`, `neon`, `reve
 
 ## Deployment (Vercel)
 
-The site is meant to be deployed on [Vercel](https://vercel.com), which detects Next.js and Bun (`bun.lock`) on its own: no `vercel.json` is needed.
+The site is deployed on [Vercel](https://vercel.com). `vercel.json` pins the build settings, so they don't depend on the project's dashboard settings: framework Next.js, install with `bun install --frozen-lockfile`, build with `bun run build`, output in `.next`. Values in `vercel.json` override the dashboard ones. Without it, a project imported while the repo was still the old Vite template keeps the Vite preset and fails looking for a `dist` folder (`STATIC_BUILD_NO_OUT_DIR`).
 
-1. In Vercel, **Add New → Project** and import `Verlap/portfolio` from GitHub.
-2. Keep the defaults (framework preset Next.js, root directory `./`) and deploy.
-3. From then on every push to `main` deploys to production, and every pull request gets its own preview URL.
+1. In Vercel, **Add New → Project** and import `Verlap/portfolio` from GitHub. Root directory `./`.
+2. Every push to `main` deploys to production, and every pull request gets its own preview URL.
 
 The language redirect in `proxy.ts` and image optimization need a server, so the site can't be hosted on GitHub Pages.
 
