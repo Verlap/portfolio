@@ -129,15 +129,20 @@ export const en = {
     techLabel: "Technologies",
     codeLabel: "Code",
     demoLabel: "Live demo",
-    // TODO: replace these placeholders with real projects (keep es.ts in sync).
     items: [
       {
-        title: "Project one",
+        title: "ClinicFlow",
         description:
-          "Placeholder: a short sentence about what the project does and the problem it solves.",
-        tech: ["React", "TypeScript", "Next.js"],
-        repo: "https://github.com/Verlap",
+          "Medical appointment scheduling: a FastAPI + DDD backend on PostgreSQL that blocks double bookings, and an accessible React frontend.",
+        tech: ["FastAPI", "PostgreSQL", "DDD", "React", "TypeScript", "TanStack Query"],
+        repo: "https://github.com/Verlap/ClinicFlow",
+        demo: "https://clinic-flow-seven-jade.vercel.app",
+        image: {
+          src: "/images/projects/clinicflow.png",
+          alt: "ClinicFlow appointments screen with filters by status, provider and date range.",
+        },
       },
+      // TODO: replace these placeholders with real projects (keep es.ts in sync).
       {
         title: "Project two",
         description:

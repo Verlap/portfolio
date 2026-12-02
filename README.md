@@ -63,7 +63,7 @@ All text lives in `content/`. You don't need to touch the components to change t
 - **Language files** are type-checked against `PortfolioContent`. If you add a key to one language and forget the other, the build fails.
 - **Experience** entries have a company, a location (for example `"Houston, TX (Remote)"`), a role, start and end dates and highlights. Dates use the `YYYY-MM` format (for example `"2025-08"`), and the page shows them as "Aug 2025" in English and "ago 2025" in Spanish.
 - **Skills** are groups with a title and a list of items. Card colors rotate through the theme colors in order.
-- **Projects** live under `projects.items`. Each one has a title, a description, its technologies and optional `repo` / `demo` links. The current items are placeholders marked `TODO`: replace them in both language files.
+- **Projects** live under `projects.items`. Each one has a title, a short description, its technologies, optional `repo` / `demo` links and an optional screenshot (`image`, stored in `public/images/projects/`) that links to the demo. Cards show it cropped to 16:10 from the top, so keep the important part centered and near the top. ClinicFlow is a real project; the other two items are placeholders marked `TODO`: replace them in both language files.
 - **CV:** a single English PDF at `public/cv/CV_Maria_Mesa_Rojas.pdf`, used by both languages. The Spanish button says so ("PDF, en inglés"). Change the path in `content/shared.ts`.
 - **Hero photo:** `public/images/maria-camila.png`, a cut-out PNG with a transparent background. Its alt text is `hero.photoAlt` in each language file.
 

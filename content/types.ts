@@ -16,6 +16,8 @@ export interface Project {
   repo?: string;
   /** Live demo URL. */
   demo?: string;
+  /** Screenshot in /public; cards crop it to 16:10 from the top. */
+  image?: { src: string; alt: string };
 }
 
 export interface ExperienceItem {
