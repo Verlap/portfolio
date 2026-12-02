@@ -129,15 +129,15 @@ export const es = {
     techLabel: "Tecnologías",
     codeLabel: "Código",
     demoLabel: "Demo",
-    // TODO: reemplazar estos placeholders con proyectos reales (mantener en.ts igual).
     items: [
       {
-        title: "Proyecto uno",
+        title: "ClinicFlow",
         description:
-          "Placeholder: una frase corta sobre qué hace el proyecto y qué problema resuelve.",
-        tech: ["React", "TypeScript", "Next.js"],
-        repo: "https://github.com/Verlap",
+          "Agenda de citas médicas con la disponibilidad de cada profesional. Backend en FastAPI organizado con diseño orientado al dominio, donde PostgreSQL impide por sí mismo las citas duplicadas, y un frontend en React accesible que anuncia a los lectores de pantalla cada cambio de página, carga y error.",
+        tech: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy 2", "DDD", "React", "TypeScript", "TanStack Query", "Tailwind CSS", "Vitest"],
+        repo: "https://github.com/Verlap/ClinicFlow",
       },
+      // TODO: reemplazar estos placeholders con proyectos reales (mantener en.ts igual).
       {
         title: "Proyecto dos",
         description:
