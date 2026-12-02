@@ -16,7 +16,7 @@ export interface Project {
   repo?: string;
   /** Live demo URL. */
   demo?: string;
-  /** Screenshot in /public, 16:10 (e.g. 1200×750). */
+  /** Screenshot in /public; cards crop it to 16:10 from the top. */
   image?: { src: string; alt: string };
 }
 
