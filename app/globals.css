@@ -1,0 +1,317 @@
+@import "tailwindcss";
+
+/* Dark mode follows the data-theme attribute set by the theme script/toggle. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+ * Design tokens: see theme-guideline.md.
+ * Light = earth tones (cream, sand, terracotta, olive, ochre).
+ * Dark  = greens (deep forest, moss, mint, lime).
+ */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surfaces */
+  --surface: #f6f1e9;
+  --surface-raised: #ede3d4;
+  --surface-sunken: #e3d5c0;
+
+  /* Lines */
+  --line: #d4c2a6;
+  --line-strong: #9a8266;
+
+  /* Text */
+  --ink: #2b1e16;
+  --ink-soft: #5e4a3b;
+  --ink-muted: #7a6352;
+
+  /* Brand */
+  --primary: #a64b2a;
+  --primary-hover: #8a3b1f;
+  --primary-soft: #f7e7da;
+  --on-primary: #fff8f0;
+  --secondary: #5f6b3f;
+  --accent: #7e5f27;
+
+  /* States */
+  --success: #4a6b3a;
+  --warning: #8a5a12;
+  --error: #a8322d;
+
+  --focus-ring: 0 0 0 2px var(--surface), 0 0 0 4px var(--primary);
+
+  /* Neon glow strength: subtle on cream so it doesn't muddy the page. */
+  --neon-glow: 28%;
+  --neon-inner: 8%;
+  --grain-opacity: 0.07;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --surface: #0e1712;
+  --surface-raised: #15221a;
+  --surface-sunken: #1c2e24;
+
+  --line: #2b4235;
+  --line-strong: #53735f;
+
+  --ink: #e4eee6;
+  --ink-soft: #a8bdae;
+  --ink-muted: #7f9887;
+
+  --primary: #5ecf94;
+  --primary-hover: #86e0b0;
+  --primary-soft: #183a29;
+  --on-primary: #0b1a12;
+  --secondary: #47a074;
+  --accent: #c5e07a;
+
+  --success: #7bd389;
+  --warning: #e6c15a;
+  --error: #f08a7e;
+
+  --neon-glow: 55%;
+  --neon-inner: 16%;
+  --grain-opacity: 0.09;
+}
+
+@theme inline {
+  /* Colors → bg-surface, text-ink-soft, border-line-strong, bg-primary… */
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-muted: var(--ink-muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-on-primary: var(--on-primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+
+  /* Fonts → font-sans (Poppins), font-display (Anton) */
+  --font-sans: var(--font-poppins), system-ui, sans-serif;
+  --font-display: var(--font-anton), "Impact", "Arial Narrow", sans-serif;
+}
+
+/* Type scale → text-display, text-h1 … text-caption */
+@theme {
+  --text-display: 4rem;
+  --text-display--line-height: 1.05;
+  --text-display--font-weight: 600;
+  --text-h1: 3rem;
+  --text-h1--line-height: 1.1;
+  --text-h1--font-weight: 600;
+  --text-h2: 2rem;
+  --text-h2--line-height: 1.2;
+  --text-h2--font-weight: 600;
+  --text-h3: 1.5rem;
+  --text-h3--line-height: 1.3;
+  --text-h3--font-weight: 500;
+  --text-body: 1rem;
+  --text-body--line-height: 1.6;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.5;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1.4;
+  --text-caption--font-weight: 500;
+  --text-caption--letter-spacing: 0.04em;
+}
+
+@layer base {
+  body {
+    background-color: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    transition:
+      background-color 200ms ease,
+      color 200ms ease;
+  }
+
+  :focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+    border-radius: 6px;
+  }
+
+  ::selection {
+    background: var(--primary);
+    color: var(--on-primary);
+  }
+}
+
+/*
+ * Patterns: reusable combinations of tokens. Utilities written next to them
+ * in markup (e.g. `btn h-10`) win, so they stay easy to adjust per use.
+ */
+@layer components {
+  /* Display headings: Anton is a single weight, so never synthesize bold. */
+  .heading-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+  }
+
+  .btn {
+    display: inline-flex;
+    height: 3rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 6px;
+    padding-inline: 1.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    white-space: nowrap;
+    transition:
+      background-color 200ms ease,
+      border-color 200ms ease,
+      color 200ms ease;
+  }
+
+  /* Only once per view, for the main action. */
+  .btn-primary {
+    background-color: var(--primary);
+    color: var(--on-primary);
+  }
+  .btn-primary:hover {
+    background-color: var(--primary-hover);
+  }
+
+  .btn-secondary {
+    border: 1px solid var(--line-strong);
+    color: var(--ink);
+  }
+  .btn-secondary:hover {
+    background-color: var(--surface-sunken);
+  }
+
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background-color: var(--surface-raised);
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    background-color: var(--primary-soft);
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+
+  /*
+   * Neon border: set --neon to a theme color (e.g. var(--secondary)).
+   * Glow strength comes from --neon-glow / --neon-inner per theme.
+   */
+  .neon {
+    --neon: var(--primary);
+    border-color: var(--neon);
+    box-shadow:
+      0 0 0 1px color-mix(in oklab, var(--neon) 35%, transparent),
+      0 0 18px 0 color-mix(in oklab, var(--neon) var(--neon-glow), transparent),
+      inset 0 0 14px 0 color-mix(in oklab, var(--neon) var(--neon-inner), transparent);
+    transition:
+      box-shadow 200ms ease,
+      background-color 200ms ease;
+  }
+  .neon:hover,
+  .neon:focus-within {
+    box-shadow:
+      0 0 0 1px var(--neon),
+      0 0 28px 2px color-mix(in oklab, var(--neon) var(--neon-glow), transparent),
+      inset 0 0 18px 0 color-mix(in oklab, var(--neon) var(--neon-inner), transparent);
+  }
+
+  /*
+   * Scroll reveal: hidden only when JS is running (html[data-js]), so the
+   * content is always readable without it. <Reveal> sets data-revealed once.
+   */
+  .reveal {
+    transition:
+      opacity 600ms cubic-bezier(0.2, 0.7, 0.2, 1),
+      translate 600ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  html[data-js] .reveal:not([data-revealed]) {
+    opacity: 0;
+    translate: 0 1rem;
+  }
+
+  /* Paper-like noise behind the content of a section. */
+  .grain {
+    position: relative;
+    isolation: isolate;
+  }
+  .grain::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: var(--grain-opacity);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* Smooth anchor scrolling only for people who have not asked for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+
+  html[data-js] .reveal:not([data-revealed]) {
+    opacity: 1;
+    translate: none;
+  }
+}
+
+/* Printing never scrolls, so nothing would ever be revealed. */
+@media print {
+  html[data-js] .reveal:not([data-revealed]) {
+    opacity: 1;
+    translate: none;
+  }
+}
+
+/* Visible only when focused, so keyboard users can jump past the header. */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
