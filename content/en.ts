@@ -136,7 +136,7 @@ export const en = {
           "Medical appointment scheduling: a FastAPI + DDD backend on PostgreSQL that blocks double bookings, and an accessible React frontend.",
         tech: ["FastAPI", "PostgreSQL", "DDD", "React", "TypeScript", "TanStack Query"],
         repo: "https://github.com/Verlap/ClinicFlow",
-        demo: "https://clinic-flow-xlappy.vercel.app",
+        demo: "https://clinic-flow-seven-jade.vercel.app",
         image: {
           src: "/images/projects/clinicflow.png",
           alt: "ClinicFlow appointments screen with filters by status, provider and date range.",

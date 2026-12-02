@@ -136,7 +136,7 @@ export const es = {
           "Agenda de citas médicas: backend en FastAPI + DDD sobre PostgreSQL que impide citas duplicadas, y un frontend en React accesible.",
         tech: ["FastAPI", "PostgreSQL", "DDD", "React", "TypeScript", "TanStack Query"],
         repo: "https://github.com/Verlap/ClinicFlow",
-        demo: "https://clinic-flow-xlappy.vercel.app",
+        demo: "https://clinic-flow-seven-jade.vercel.app",
         image: {
           src: "/images/projects/clinicflow.png",
           alt: "Pantalla de agenda de ClinicFlow con filtros por estado, profesional y rango de fechas.",
