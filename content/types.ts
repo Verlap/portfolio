@@ -16,6 +16,8 @@ export interface Project {
   repo?: string;
   /** Live demo URL. */
   demo?: string;
+  /** Screenshot in /public, 16:10 (e.g. 1200×750). */
+  image?: { src: string; alt: string };
 }
 
 export interface ExperienceItem {

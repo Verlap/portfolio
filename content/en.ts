@@ -133,9 +133,14 @@ export const en = {
       {
         title: "ClinicFlow",
         description:
-          "Medical appointment scheduling with provider availability. A FastAPI backend organized with domain-driven design, where PostgreSQL itself prevents double bookings, and an accessible React frontend that announces every page change, loading state and error to screen readers.",
-        tech: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy 2", "DDD", "React", "TypeScript", "TanStack Query", "Tailwind CSS", "Vitest"],
+          "Medical appointment scheduling: a FastAPI + DDD backend on PostgreSQL that blocks double bookings, and an accessible React frontend.",
+        tech: ["FastAPI", "PostgreSQL", "DDD", "React", "TypeScript", "TanStack Query"],
         repo: "https://github.com/Verlap/ClinicFlow",
+        demo: "https://clinic-flow-xlappy.vercel.app",
+        image: {
+          src: "/images/projects/clinicflow.png",
+          alt: "ClinicFlow appointments screen with filters by status, provider and date range.",
+        },
       },
       // TODO: replace these placeholders with real projects (keep es.ts in sync).
       {

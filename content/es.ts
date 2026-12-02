@@ -133,9 +133,14 @@ export const es = {
       {
         title: "ClinicFlow",
         description:
-          "Agenda de citas médicas con la disponibilidad de cada profesional. Backend en FastAPI organizado con diseño orientado al dominio, donde PostgreSQL impide por sí mismo las citas duplicadas, y un frontend en React accesible que anuncia a los lectores de pantalla cada cambio de página, carga y error.",
-        tech: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy 2", "DDD", "React", "TypeScript", "TanStack Query", "Tailwind CSS", "Vitest"],
+          "Agenda de citas médicas: backend en FastAPI + DDD sobre PostgreSQL que impide citas duplicadas, y un frontend en React accesible.",
+        tech: ["FastAPI", "PostgreSQL", "DDD", "React", "TypeScript", "TanStack Query"],
         repo: "https://github.com/Verlap/ClinicFlow",
+        demo: "https://clinic-flow-xlappy.vercel.app",
+        image: {
+          src: "/images/projects/clinicflow.png",
+          alt: "Pantalla de agenda de ClinicFlow con filtros por estado, profesional y rango de fechas.",
+        },
       },
       // TODO: reemplazar estos placeholders con proyectos reales (mantener en.ts igual).
       {
