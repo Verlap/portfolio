@@ -1,8 +1,10 @@
 # Maria Camila Mesa Rojas: Portfolio
 
-Single-page portfolio in English (`/en`) and Spanish (`/es`), built with Next.js (App Router), TypeScript and Tailwind CSS. Dependencies are managed with [Bun](https://bun.sh).
+Single-page portfolio in English (`/en`) and Spanish (`/es`), built with Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS v4. Dependencies are managed with [Bun](https://bun.sh).
 
 ## Commands
+
+Requires Node.js 20.9 or later (Next.js 16) and Bun.
 
 ```bash
 bun install      # install dependencies
@@ -12,7 +14,40 @@ bun run start    # serve the production build
 bun run lint     # ESLint
 ```
 
-Visiting `/` redirects to `/en` or `/es`, depending on the browser's language.
+Visiting `/` redirects to `/en` or `/es`, depending on the browser's language (`proxy.ts`).
+
+## What's on the page
+
+| Section | Anchor | Component |
+| --- | --- | --- |
+| Hero: name, title, value proposition, photo and the actions (view experience, contact, download CV) | `#top` | `components/hero.tsx` |
+| About | `#about` | `components/about.tsx` |
+| Experience timeline, revealed in order as it scrolls into view (once) | `#experience` | `components/experience.tsx` |
+| Skills, one card per group with a neon border | `#skills` | `components/skills.tsx` |
+| Projects and the technologies behind them | `#projects` | `components/projects.tsx` |
+| Contact: email, LinkedIn and GitHub | `#contact` | `components/contact.tsx` |
+
+The header is sticky and never hides on scroll. It links to every section and underlines the one in view. It also holds the language switch and the light/dark theme toggle. The hero is exactly one screen tall, so one or two scroll steps move past it.
+
+## Project structure
+
+```text
+app/
+  [lang]/layout.tsx   # <html>, fonts (Poppins, Anton), metadata, theme script
+  [lang]/page.tsx     # the single page: header, sections, footer
+  globals.css         # design tokens, Tailwind theme and patterns
+components/           # one file per section, plus header, nav and client helpers
+  active-section.ts   # scroll-spy shared by the desktop and mobile nav
+  reveal-list.tsx     # scroll reveal for the experience timeline
+content/              # all copy, in both languages (see below)
+public/
+  cv/                 # the downloadable CV
+  images/             # the hero photo
+proxy.ts              # redirects / to the visitor's language
+theme-guideline.md    # colors, type, patterns and usage rules
+```
+
+Only the header nav, mobile menu, theme toggle and scroll reveal run on the client. Everything else is a server component.
 
 ## Editing content
 
@@ -25,20 +60,24 @@ All text lives in `content/`. You don't need to touch the components to change t
 | `content/es.ts` | The same keys, in Spanish |
 | `content/types.ts` | The shape both language files must follow |
 
-- **Experience dates** use the `YYYY-MM` format (for example `"2025-08"`). The page shows them as "Aug 2025" in English and "ago 2025" in Spanish.
 - **Language files** are type-checked against `PortfolioContent`. If you add a key to one language and forget the other, the build fails.
-- **CV:** a single English PDF at `public/cv/CV_Maria_Mesa_Rojas.pdf`, used by both languages. Change the path in `content/shared.ts`.
-
-- **Projects** live under `projects.items` in both language files. Each one has a title, a description, its technologies and optional `repo` / `demo` links.
-- **Hero photo:** `public/images/maria-camila.png`, a cut-out PNG with a transparent background.
+- **Experience** entries have a company, a location (for example `"Houston, TX (Remote)"`), a role, start and end dates and highlights. Dates use the `YYYY-MM` format (for example `"2025-08"`), and the page shows them as "Aug 2025" in English and "ago 2025" in Spanish.
+- **Skills** are groups with a title and a list of items. Card colors rotate through the theme colors in order.
+- **Projects** live under `projects.items`. Each one has a title, a description, its technologies and optional `repo` / `demo` links. The current items are placeholders marked `TODO`: replace them in both language files.
+- **CV:** a single English PDF at `public/cv/CV_Maria_Mesa_Rojas.pdf`, used by both languages. The Spanish button says so ("PDF, en inglés"). Change the path in `content/shared.ts`.
+- **Hero photo:** `public/images/maria-camila.png`, a cut-out PNG with a transparent background. Its alt text is `hero.photoAlt` in each language file.
 
 ## Design
 
 Colors, fonts and reusable patterns (`btn-primary`, `card`, `tag`, `neon`, `reveal`…) are documented in [`theme-guideline.md`](theme-guideline.md) and defined in `app/globals.css`. Use the token classes (`bg-surface-raised`, `text-ink-soft`, `border-line-strong`…) instead of raw colors, so both themes keep working.
 
+- **Light theme:** earth tones. **Dark theme:** greens. The theme follows the system setting until the visitor picks one, and the choice is saved.
+- **Fonts:** Poppins for all text, Anton only for the hero headline and section titles. Both are loaded with `next/font/google`.
+- **Tailwind** runs through the `@tailwindcss/turbopack` loader configured in `next.config.ts`. There is no `postcss.config` or `tailwind.config`.
+
 ## Deployment (Vercel)
 
-The site is deployed on [Vercel](https://vercel.com), which detects Next.js and Bun (`bun.lock`) on its own: no `vercel.json` is needed.
+The site is meant to be deployed on [Vercel](https://vercel.com), which detects Next.js and Bun (`bun.lock`) on its own: no `vercel.json` is needed.
 
 1. In Vercel, **Add New → Project** and import `Verlap/portfolio` from GitHub.
 2. Keep the defaults (framework preset Next.js, root directory `./`) and deploy.
@@ -50,5 +89,11 @@ The language redirect in `proxy.ts` and image optimization need a server, so the
 
 - Semantic landmarks, a "Skip to content" link, and one `<h1>` followed by `<h2>`/`<h3>` headings in order.
 - Everything works with the keyboard. Focus rings are visible, and the mobile menu closes with Escape and returns focus to its button.
-- Light and dark themes meet WCAG AA contrast. The theme follows the system setting until the visitor picks one, and the choice is saved.
+- The always-visible header marks the section in view with `aria-current`. Its blurred background stays readable over the hero, with a near-opaque fallback where `backdrop-filter` isn't supported.
+- The hero photo has descriptive alt text in both languages, and text never sits on top of it.
+- Light and dark themes meet WCAG AA contrast.
 - `prefers-reduced-motion` turns off smooth scrolling, transitions and the scroll-reveal animation. Without JavaScript all content stays visible.
+
+## Notes
+
+`AGENTS.md` is generated by `next dev`. It reminds coding agents that this Next.js version has breaking changes and to read the docs in `node_modules/next/dist/docs/`. Keep it committed: removing it only makes `next dev` recreate it.
