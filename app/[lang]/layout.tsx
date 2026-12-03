@@ -38,8 +38,13 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const { meta } = getContent(lang);
+  // Set by Vercel at build time; link previews need absolute URLs.
+  const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
   return {
+    metadataBase: new URL(
+      productionHost ? `https://${productionHost}` : "http://localhost:3000",
+    ),
     title: meta.title,
     description: meta.description,
     alternates: {
@@ -51,6 +56,9 @@ export async function generateMetadata({
       description: meta.description,
       type: "profile",
       locale: lang === "es" ? "es_CO" : "en_US",
+      images: [
+        { url: "/images/og.jpg", width: 1200, height: 630, alt: meta.title },
+      ],
     },
   };
 }
