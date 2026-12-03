@@ -39,14 +39,16 @@ export function SiteHeader({
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-surface/95 supports-[backdrop-filter]:bg-surface/75 supports-[backdrop-filter]:backdrop-blur-xl supports-[backdrop-filter]:backdrop-saturate-150">
       <div className="relative mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-6 sm:px-8">
+        {/* Hidden on phones: it wraps to three lines there, and the hero
+            right below shows the name in large type anyway. */}
         <a
           href="#top"
-          className="rounded-md text-sm leading-tight font-semibold tracking-tight sm:text-base"
+          className="hidden rounded-md leading-tight font-semibold tracking-tight sm:block"
         >
           {profile.name}
         </a>
 
-        <div className="flex items-center gap-2">
+        <div className="ml-auto flex items-center gap-2">
           <nav aria-label={content.ui.primaryNav}>
             <NavLinks items={items} />
             <MobileNav items={items} menuLabel={content.ui.menu} />

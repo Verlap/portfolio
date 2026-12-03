@@ -91,16 +91,18 @@ export function Hero({ content }: { content: PortfolioContent }) {
           </a>
         </div>
 
-        {/* d: photo, anchored to the bottom edge like a cut-out. On desktop
-            it spills a little past its column so the figure reads larger. */}
-        <div className="relative min-h-56 [grid-area:d] lg:-mx-8">
+        {/* d: photo, anchored to the bottom edge like a cut-out. On mobile
+            the box is square, so the circles, sized from its width, stay
+            below the actions. On desktop it fills the middle column and
+            spills a little past it so the figure reads larger. */}
+        <div className="relative mx-auto aspect-square w-full max-w-[26rem] self-end [grid-area:d] lg:-mx-8 lg:aspect-auto lg:w-auto lg:max-w-none lg:self-stretch">
           <div
             aria-hidden="true"
-            className="absolute bottom-[-18%] left-1/2 aspect-square w-[min(92%,26rem)] -translate-x-1/2 rounded-full bg-surface-sunken ring-1 ring-line lg:w-[96%]"
+            className="absolute bottom-[-12%] left-1/2 aspect-square w-[88%] -translate-x-1/2 rounded-full bg-surface-sunken ring-1 ring-line lg:bottom-[-18%] lg:w-[96%]"
           />
           <div
             aria-hidden="true"
-            className="absolute bottom-[-22%] left-1/2 aspect-square w-[min(104%,30rem)] -translate-x-1/2 rounded-full border border-dashed border-accent/40 lg:w-[110%]"
+            className="absolute bottom-[-16%] left-1/2 aspect-square w-full -translate-x-1/2 rounded-full border border-dashed border-accent/40 lg:bottom-[-22%] lg:w-[110%]"
           />
           <Image
             src={photo}
