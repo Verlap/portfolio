@@ -142,14 +142,19 @@ export const es = {
           alt: "Pantalla de agenda de ClinicFlow con filtros por estado, profesional y rango de fechas.",
         },
       },
-      // TODO: reemplazar estos placeholders con proyectos reales (mantener en.ts igual).
       {
-        title: "Proyecto dos",
+        title: "Clima",
         description:
-          "Placeholder: una librería de componentes accesibles con documentación y tests.",
-        tech: ["React", "Storybook", "Jest", "WCAG"],
-        repo: "https://github.com/Verlap",
+          "El clima de cualquier ciudad con la API de Open-Meteo: ahora, próximas horas, 7 días y calidad del aire, sobre un fondo animado en CSS que cambia con el cielo.",
+        tech: ["React", "TypeScript", "Vite", "Open-Meteo API", "CSS animations"],
+        repo: "https://github.com/Verlap/wheather-app",
+        demo: "https://wheater-app-gold.vercel.app",
+        image: {
+          src: "/images/projects/clima.png",
+          alt: "App de clima mostrando Tokio despejado a 13°, con los próximos 7 días, las próximas horas, el arco del sol y la calidad del aire.",
+        },
       },
+      // TODO: reemplazar este placeholder con un proyecto real (mantener en.ts igual).
       {
         title: "Proyecto tres",
         description:
