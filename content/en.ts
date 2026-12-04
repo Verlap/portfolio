@@ -142,14 +142,19 @@ export const en = {
           alt: "ClinicFlow appointments screen with filters by status, provider and date range.",
         },
       },
-      // TODO: replace these placeholders with real projects (keep es.ts in sync).
       {
-        title: "Project two",
+        title: "Clima",
         description:
-          "Placeholder: an accessible component library with documentation and tests.",
-        tech: ["React", "Storybook", "Jest", "WCAG"],
-        repo: "https://github.com/Verlap",
+          "Weather for any city using the Open-Meteo API: current conditions, the next hours, 7 days and air quality, over a CSS-animated background that changes with the sky.",
+        tech: ["React", "TypeScript", "Vite", "Open-Meteo API", "CSS animations"],
+        repo: "https://github.com/Verlap/wheather-app",
+        demo: "https://wheater-app-gold.vercel.app",
+        image: {
+          src: "/images/projects/clima.png",
+          alt: "Weather app showing clear skies in Tokyo at 13°, with the next 7 days, the next hours, the sun's arc and air quality.",
+        },
       },
+      // TODO: replace this placeholder with a real project (keep es.ts in sync).
       {
         title: "Project three",
         description:
