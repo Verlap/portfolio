@@ -107,7 +107,7 @@ export const es = {
       },
       {
         title: "UI y estilos",
-        items: ["Tailwind CSS", "Material UI", "Bootstrap", "Sass", "styled-components", "HTML5", "CSS3", "Figma"],
+        items: ["Tailwind CSS", "Material UI", "Bootstrap", "Sass", "styled-components", "Storybook", "HTML5", "CSS3", "Figma"],
       },
       {
         title: "Testing y calidad",
@@ -146,7 +146,7 @@ export const es = {
         title: "Clima",
         description:
           "El clima de cualquier ciudad con la API de Open-Meteo: ahora, próximas horas, 7 días y calidad del aire, sobre un fondo animado en CSS que cambia con el cielo.",
-        tech: ["React", "TypeScript", "Vite", "Open-Meteo API", "CSS animations"],
+        tech: ["React", "TypeScript", "Vite", "Storybook", "Open-Meteo API", "CSS animations"],
         repo: "https://github.com/Verlap/wheather-app",
         demo: "https://wheater-app-gold.vercel.app",
         image: {
