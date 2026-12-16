@@ -154,13 +154,6 @@ export const es = {
           alt: "App de clima mostrando Tokio despejado a 13°, con los próximos 7 días, las próximas horas, el arco del sol y la calidad del aire.",
         },
       },
-      // TODO: reemplazar este placeholder con un proyecto real (mantener en.ts igual).
-      {
-        title: "Proyecto tres",
-        description:
-          "Placeholder: un dashboard en tiempo real alimentado por WebSockets y desplegado en AWS.",
-        tech: ["Next.js", "WebSockets", "Docker", "AWS"],
-      },
     ],
   },
   contact: {
