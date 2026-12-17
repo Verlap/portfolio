@@ -154,13 +154,6 @@ export const en = {
           alt: "Weather app showing clear skies in Tokyo at 13°, with the next 7 days, the next hours, the sun's arc and air quality.",
         },
       },
-      // TODO: replace this placeholder with a real project (keep es.ts in sync).
-      {
-        title: "Project three",
-        description:
-          "Placeholder: a real-time dashboard fed by WebSockets and deployed on AWS.",
-        tech: ["Next.js", "WebSockets", "Docker", "AWS"],
-      },
     ],
   },
   contact: {
