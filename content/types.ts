@@ -87,6 +87,10 @@ export interface PortfolioContent {
     heading: string;
     intro: string;
     emailLabel: string;
+    /** Copy-email button: its label, the label once copied, and the message if copying fails. */
+    copyEmail: string;
+    emailCopied: string;
+    copyEmailFailed: string;
     linkedinLabel: string;
     githubLabel: string;
   };

@@ -174,6 +174,9 @@ export const es = {
     intro:
       "Estoy abierta a roles frontend remotos y colaboraciones. La mejor forma de contactarme es por correo.",
     emailLabel: "Correo",
+    copyEmail: "Copiar correo",
+    emailCopied: "Copiado",
+    copyEmailFailed: "No se pudo copiar. Selecciona la dirección para copiarla.",
     linkedinLabel: "LinkedIn",
     githubLabel: "GitHub",
   },
