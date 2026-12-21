@@ -57,6 +57,8 @@ export interface PortfolioContent {
     viewExperience: string;
     downloadCv: string;
     cvFormat: string;
+    /** The CV in this language, a PDF in /public/cv. */
+    cv: { href: string; lang: string };
     contact: string;
     photoAlt: string;
   };
