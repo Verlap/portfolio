@@ -2,9 +2,9 @@ import type { PortfolioContent } from "./types";
 
 export const es = {
   meta: {
-    title: "Maria Camila Mesa Rojas · Ingeniera de Software",
+    title: "Maria Camila Mesa Rojas · Frontend Engineer",
     description:
-      "Ingeniera de software especializada en React, React Native y Next.js, que ahora también construye full stack con Python y FastAPI: interfaces accesibles, sistemas de diseño y arquitectura DDD. Desde Colombia, disponible para trabajo remoto.",
+      "Frontend Engineer especializada en React, React Native y Next.js, que ahora también construye full stack con Python y FastAPI: interfaces accesibles, sistemas de diseño y arquitectura DDD. Desde Colombia, disponible para trabajo remoto.",
   },
   ui: {
     skipToContent: "Saltar al contenido",
@@ -22,7 +22,7 @@ export const es = {
     contact: "Contacto",
   },
   hero: {
-    title: "Ingeniera de Software · React, React Native y Next.js · Python/FastAPI",
+    title: "Frontend Engineer · React, React Native y Next.js · Python/FastAPI",
     valueProposition:
       "Construyo interfaces en React accesibles y mantenibles, que escalan con el producto y con el equipo.",
     location: "Floridablanca, Santander, Colombia",
@@ -38,7 +38,7 @@ export const es = {
   about: {
     heading: "Sobre mí",
     paragraphs: [
-      "Soy ingeniera de software con más de cinco años construyendo aplicaciones React en producción (React, React Native y Next.js) con TypeScript, incluido trabajo remoto para empresas de EE. UU. Soy autodidacta: aprendo con documentación oficial y proyectos prácticos desde 2019.",
+      "Soy frontend engineer con más de cinco años construyendo aplicaciones React en producción (React, React Native y Next.js) con TypeScript, incluido trabajo remoto para empresas de EE. UU. Soy autodidacta: aprendo con documentación oficial y proyectos prácticos desde 2019.",
       "He liderado migraciones de Angular a React, construido librerías de componentes reutilizables y sistemas de diseño, y aplicado diseño orientado al dominio (DDD) en equipos Agile/Scrum. Me importan las pruebas y la accesibilidad, y ahora también construyo full stack con Python y FastAPI.",
       "Uso a diario herramientas de desarrollo con IA (Cursor, Claude Code, GitHub Copilot) con un flujo que prioriza la planificación y las pruebas: planifico la estructura antes de implementar, escribo y valido las pruebas primero, y mantengo el lint y el tipado estricto en CI.",
       "Hablo español (nativo) e inglés (B2 alto, EF SET 60/100), y estoy aprendiendo catalán (A2).",

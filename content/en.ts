@@ -2,9 +2,9 @@ import type { PortfolioContent } from "./types";
 
 export const en = {
   meta: {
-    title: "Maria Camila Mesa Rojas · Software Engineer",
+    title: "Maria Camila Mesa Rojas · Frontend Engineer",
     description:
-      "Software Engineer specializing in React, React Native and Next.js, now building full stack with Python and FastAPI: accessible interfaces, design systems and DDD architecture. Based in Colombia, open to remote work.",
+      "Frontend Engineer specializing in React, React Native and Next.js, now building full stack with Python and FastAPI: accessible interfaces, design systems and DDD architecture. Based in Colombia, open to remote work.",
   },
   ui: {
     skipToContent: "Skip to content",
@@ -22,7 +22,7 @@ export const en = {
     contact: "Contact",
   },
   hero: {
-    title: "Software Engineer · React, React Native & Next.js · Python/FastAPI",
+    title: "Frontend Engineer · React, React Native & Next.js · Python/FastAPI",
     valueProposition:
       "I build accessible, maintainable React interfaces that scale with the product and the team.",
     location: "Floridablanca, Santander, Colombia",
@@ -38,7 +38,7 @@ export const en = {
   about: {
     heading: "About",
     paragraphs: [
-      "I'm a software engineer with more than five years building production React applications (React, React Native and Next.js) with TypeScript, including remote work for US companies. I'm self-taught: I've been learning through official documentation and hands-on projects since 2019.",
+      "I'm a frontend engineer with more than five years building production React applications (React, React Native and Next.js) with TypeScript, including remote work for US companies. I'm self-taught: I've been learning through official documentation and hands-on projects since 2019.",
       "I've led Angular-to-React migrations, built reusable component libraries and design systems, and applied domain-driven design (DDD) in Agile/Scrum teams. I care about testing and accessibility, and I'm now building full stack with Python and FastAPI.",
       "I use AI coding tools every day (Cursor, Claude Code, GitHub Copilot) with a plan-first, test-first workflow: I plan the structure up front, write and validate the tests before the implementation, and keep lint and strict typing in CI.",
       "I speak Spanish (native) and English (upper B2, EF SET 60/100), and I'm learning Catalan (A2).",
