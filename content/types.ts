@@ -57,6 +57,8 @@ export interface PortfolioContent {
     viewExperience: string;
     downloadCv: string;
     cvFormat: string;
+    /** The CV in this language, a PDF in /public/cv. */
+    cv: { href: string; lang: string };
     contact: string;
     photoAlt: string;
   };
@@ -85,6 +87,10 @@ export interface PortfolioContent {
     heading: string;
     intro: string;
     emailLabel: string;
+    /** Copy-email button: its label, the label once copied, and the message if copying fails. */
+    copyEmail: string;
+    emailCopied: string;
+    copyEmailFailed: string;
     linkedinLabel: string;
     githubLabel: string;
   };

@@ -4,7 +4,7 @@ export const en = {
   meta: {
     title: "Maria Camila Mesa Rojas · Frontend Engineer",
     description:
-      "Frontend Engineer specializing in React and Next.js, now building full stack with Python and FastAPI: accessible interfaces, design systems and DDD architecture. Based in Colombia, open to remote work.",
+      "Frontend Engineer specializing in React, React Native and Next.js, now building full stack with Python and FastAPI: accessible interfaces, design systems and DDD architecture. Based in Colombia, open to remote work.",
   },
   ui: {
     skipToContent: "Skip to content",
@@ -22,7 +22,7 @@ export const en = {
     contact: "Contact",
   },
   hero: {
-    title: "Frontend Engineer · React & Next.js · Python/FastAPI",
+    title: "Frontend Engineer · React, React Native & Next.js · Python/FastAPI",
     valueProposition:
       "I build accessible, maintainable React interfaces that scale with the product and the team.",
     location: "Floridablanca, Santander, Colombia",
@@ -30,6 +30,7 @@ export const en = {
     viewExperience: "View experience",
     downloadCv: "Download CV",
     cvFormat: "PDF",
+    cv: { href: "/cv/CV_Maria_Mesa_Rojas_EN.pdf", lang: "en" },
     contact: "Contact",
     photoAlt:
       "Maria Camila smiling, wearing round glasses and an olive sweatshirt with a duck print.",
@@ -38,8 +39,9 @@ export const en = {
     heading: "About",
     paragraphs: [
       "I'm a frontend engineer with more than five years building production React applications (React, React Native and Next.js) with TypeScript, including remote work for US companies. I'm self-taught: I've been learning through official documentation and hands-on projects since 2019.",
-      "I've led Angular-to-React migrations, maintained component libraries and design systems, and applied domain-driven design (DDD) in Agile/Scrum teams. I care about testing and accessibility, and I'm now building full stack with Python and FastAPI.",
-      "I speak Spanish (native) and English (B2), and I'm learning Catalan (A2).",
+      "I've led Angular-to-React migrations, built reusable component libraries and design systems, and applied domain-driven design (DDD) in Agile/Scrum teams. I care about testing and accessibility, and I'm now building full stack with Python and FastAPI.",
+      "I use AI coding tools every day (Cursor, Claude Code, GitHub Copilot) with a plan-first, test-first workflow: I plan the structure up front, write and validate the tests before the implementation, and keep lint and strict typing in CI.",
+      "I speak Spanish (native) and English (upper B2, EF SET 60/100), and I'm learning Catalan (A2).",
     ],
   },
   experience: {
@@ -52,9 +54,12 @@ export const en = {
         start: "2025-08",
         end: "2026-08",
         highlights: [
-          "Led the migration of major sections of the Partner Command Center module from Angular to React, improving performance and maintainability with a modular, DDD-based architecture.",
-          "Maintained and evolved the internal component library, keeping the design system consistent with the defined themes and requirements.",
+          "Migrated about 70% of the platform's components from Angular to React, cutting development time per ticket and the team's AI tool token usage.",
+          "Led the end-to-end migration of the Partner Command Center module from Angular to React, improving performance and maintainability with a modular, DDD-based architecture.",
+          "Delivered a GRC (Governance, Risk & Compliance) tab in the multi-tenant home view that gathers each client's pending tasks, audits and documents in one place, with compliance growth projections, per-client recommendations and a ranking of top clients by compliance.",
+          "Maintained and evolved the internal component library, documenting and testing components in isolation with Storybook to keep the design system consistent.",
           "Built and maintained the automated test suite (unit tests with Jest, end-to-end tests with Karate) that validates every deployment to staging and production.",
+          "Used Cursor and Claude Code daily to analyze production bugs and to implement and migrate modules and reusable components.",
         ],
       },
       {
@@ -64,7 +69,9 @@ export const en = {
         start: "2024-04",
         end: "2025-05",
         highlights: [
-          "Built responsive, scalable features with React, Next.js and TypeScript, styled with Bootstrap and Sass from Figma designs and integrated through REST APIs and WebSockets.",
+          "Built the startup's single-page application and a web app for a cancer research project with React, Next.js and TypeScript, styled with Bootstrap and Sass from Figma designs.",
+          "Developed internal tools, including a Loom-style video messaging app and a project budget generator that produces printable PDF quotes.",
+          "Worked on property and tenant management platforms with real-time chat over WebSockets, notifications and Stripe payments, integrated through REST APIs.",
           "Applied DevOps practices (Docker containers and Kubernetes orchestration) to support continuous integration and deployment on AWS.",
         ],
       },
@@ -75,7 +82,9 @@ export const en = {
         start: "2022-09",
         end: "2024-05",
         highlights: [
-          "Main technical lead of the UI/UX renewal of the SIIS healthcare platform: drove frontend architecture decisions and modernized legacy jQuery/PHP interfaces with React.",
+          "Main technical lead of the UI/UX renewal of SIIS, a healthcare platform used by about 70% of clinics in Colombia and others in Ecuador: drove frontend architecture decisions and modernized legacy jQuery/PHP interfaces with React.",
+          "Fully rebuilt authentication, the main layout and the module navigation menu, and modernized screens such as appointment scheduling and the physician view.",
+          "Built appointment scheduling reports by analyzing the PostgreSQL database structure and joining data across tables with SQL.",
           "Worked with healthcare product stakeholders to turn clinical workflow requirements into intuitive interfaces.",
         ],
       },
@@ -86,7 +95,7 @@ export const en = {
         start: "2021-04",
         end: "2024-12",
         highlights: [
-          "Built cross-platform mobile apps with React Native and Expo, plus a single-page web app, for local clients.",
+          "Built a cross-platform mobile app with React Native and Expo, plus a single-page web app, part-time alongside full-time roles.",
           "Implemented OCR reading of identity documents to auto-fill user data during onboarding, and integrated ACH bank-transfer payments into the mobile app.",
           "Added interactive maps with routes between locations using third-party React Native map libraries, before native solutions existed.",
         ],
@@ -102,8 +111,8 @@ export const en = {
         items: ["JavaScript", "TypeScript", "React", "Next.js", "Angular", "React Native", "Expo", "Redux", "TanStack Query", "Zod"],
       },
       {
-        title: "Backend & APIs",
-        items: ["Python", "PHP", "FastAPI", "Pydantic v2", "SQLAlchemy 2", "PostgreSQL", "Alembic", "REST", "OpenAPI", "WebSockets"],
+        title: "Backend, Databases & APIs",
+        items: ["Python", "PHP", "FastAPI", "Pydantic v2", "SQLAlchemy 2", "PostgreSQL", "SQL", "Alembic", "REST", "OpenAPI", "WebSockets"],
       },
       {
         title: "UI & Styling",
@@ -116,6 +125,10 @@ export const en = {
       {
         title: "Accessibility",
         items: ["WCAG", "ARIA live regions", "Focus management", "Semantic HTML", "axe", "NVDA"],
+      },
+      {
+        title: "AI-Assisted Development",
+        items: ["Claude Code", "Cursor", "GitHub Copilot", "Gemini API"],
       },
       {
         title: "Architecture & DevOps",
@@ -161,6 +174,9 @@ export const en = {
     intro:
       "I'm open to remote frontend roles and collaborations. The best way to reach me is by email.",
     emailLabel: "Email",
+    copyEmail: "Copy email",
+    emailCopied: "Copied",
+    copyEmailFailed: "Couldn't copy it. Select the address to copy it by hand.",
     linkedinLabel: "LinkedIn",
     githubLabel: "GitHub",
   },

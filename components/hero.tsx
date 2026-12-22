@@ -68,8 +68,8 @@ export function Hero({ content }: { content: PortfolioContent }) {
             {hero.contact}
           </a>
           <a
-            href={profile.cv.href}
-            hrefLang={profile.cv.lang}
+            href={hero.cv.href}
+            hrefLang={hero.cv.lang}
             type="application/pdf"
             download
             className="btn btn-secondary"

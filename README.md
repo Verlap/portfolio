@@ -41,7 +41,7 @@ components/           # one file per section, plus header, nav and client helper
   reveal-list.tsx     # scroll reveal for the experience timeline
 content/              # all copy, in both languages (see below)
 public/
-  cv/                 # the downloadable CV
+  cv/                 # the downloadable CV, one PDF per language
   images/             # the hero photo
 proxy.ts              # redirects / to the visitor's language
 theme-guideline.md    # colors, type, patterns and usage rules
@@ -55,7 +55,7 @@ All text lives in `content/`. You don't need to touch the components to change t
 
 | File | What it holds |
 | --- | --- |
-| `content/shared.ts` | Name, email, LinkedIn, GitHub and the CV file path (the same in both languages) |
+| `content/shared.ts` | Name, email, LinkedIn and GitHub (the same in both languages) |
 | `content/en.ts` | All English text: hero, about, experience, skills, projects, contact and UI labels |
 | `content/es.ts` | The same keys, in Spanish |
 | `content/types.ts` | The shape both language files must follow |
@@ -64,7 +64,7 @@ All text lives in `content/`. You don't need to touch the components to change t
 - **Experience** entries have a company, a location (for example `"Houston, TX (Remote)"`), a role, start and end dates and highlights. Dates use the `YYYY-MM` format (for example `"2025-08"`), and the page shows them as "Aug 2025" in English and "ago 2025" in Spanish.
 - **Skills** are groups with a title and a list of items. Card colors rotate through the theme colors in order.
 - **Projects** live under `projects.items`. Each one has a title, a short description, its technologies, optional `repo` / `demo` links and an optional screenshot (`image`, stored in `public/images/projects/`) that links to the demo. Cards show it cropped to 16:10 from the top, so keep the important part centered and near the top.
-- **CV:** a single English PDF at `public/cv/CV_Maria_Mesa_Rojas.pdf`, used by both languages. The Spanish button says so ("PDF, en inglés"). Change the path in `content/shared.ts`.
+- **CV:** one PDF per language in `public/cv/` (`CV_Maria_Mesa_Rojas_EN.pdf` and `CV_Maria_Mesa_Rojas_ES.pdf`). Each language file points to its own in `hero.cv`. The old single-CV path, `/cv/CV_Maria_Mesa_Rojas.pdf`, redirects to the English one (see `next.config.ts`).
 - **Hero photo:** `public/images/maria-camila.png`, a cut-out PNG with a transparent background. Its alt text is `hero.photoAlt` in each language file.
 
 ## Design
