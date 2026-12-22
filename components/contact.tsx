@@ -30,27 +30,29 @@ export function Contact({
     <Section id="contact" heading={content.heading} intro={content.intro}>
       <address className="not-italic">
         <ul className="grid gap-6 sm:grid-cols-3">
-          {/* Email: the mailto: link plus a copy button, since a mailto: link
-              does nothing for visitors without a mail app. A button cannot
-              go inside a link, so this card is not a link as a whole. */}
-          <li className="flex h-full flex-col card p-6">
-            <span className="text-base font-semibold">{content.emailLabel}</span>
-            <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1">
-              <a
-                href={`mailto:${profile.email}`}
-                className="min-w-0 flex-1 text-small break-all text-ink-soft underline-offset-4 hover:text-ink hover:underline"
-              >
+          {/* Email: the whole card is the mailto: link, like the others, plus
+              a copy button for visitors without a mail app. A button cannot
+              go inside a link, so it sits over the card as a sibling; the
+              card keeps its hover look while the pointer is on the button. */}
+          <li className="group/email relative flex flex-col">
+            <a
+              href={`mailto:${profile.email}`}
+              className="flex h-full flex-col card p-6 pr-16 group-hover/email:border-line-strong group-hover/email:bg-surface-sunken motion-safe:transition-colors"
+            >
+              <span className="text-base font-semibold">{content.emailLabel}</span>
+              <span className="mt-1 text-small break-all text-ink-soft group-hover/email:text-ink">
                 {profile.email}
-              </a>
-              <CopyEmailButton
-                email={profile.email}
-                labels={{
-                  copy: content.copyEmail,
-                  copied: content.emailCopied,
-                  failed: content.copyEmailFailed,
-                }}
-              />
-            </div>
+              </span>
+            </a>
+            <CopyEmailButton
+              email={profile.email}
+              labels={{
+                copy: content.copyEmail,
+                copied: content.emailCopied,
+                failed: content.copyEmailFailed,
+              }}
+              className="absolute top-1/2 right-4 -translate-y-1/2"
+            />
           </li>
           {links.map((link) => (
             <li key={link.label}>

@@ -12,9 +12,12 @@ type Status = "idle" | "copied" | "failed";
 export function CopyEmailButton({
   email,
   labels,
+  className = "",
 }: {
   email: string;
   labels: { copy: string; copied: string; failed: string };
+  /** Extra classes for the button, e.g. to position it over a card. */
+  className?: string;
 }) {
   const [status, setStatus] = useState<Status>("idle");
 
@@ -42,7 +45,7 @@ export function CopyEmailButton({
         onClick={copy}
         aria-label={labels.copy}
         title={labels.copy}
-        className="inline-flex size-9 shrink-0 items-center justify-center rounded-md border border-line-strong text-ink-soft hover:bg-surface-sunken hover:text-ink motion-safe:transition-colors"
+        className={`inline-flex size-9 shrink-0 items-center justify-center rounded-md border border-line-strong text-ink-soft hover:bg-surface-sunken hover:text-ink motion-safe:transition-colors ${className}`}
       >
         <svg
           aria-hidden="true"
@@ -68,7 +71,7 @@ export function CopyEmailButton({
         role="status"
         className={
           status === "failed"
-            ? "basis-full text-caption text-ink-soft"
+            ? "mt-2 text-caption text-ink-soft"
             : "sr-only"
         }
       >
