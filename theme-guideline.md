@@ -97,6 +97,7 @@ Combinaciones de tokens listas para usar. Las utilidades de Tailwind escritas al
 | `neon` | Borde y brillo a partir de `--neon` (por defecto `--primary`). Más intenso en oscuro y al hacer hover o tener foco | Cards de habilidades |
 | `reveal` | Aparece con fade y desplazamiento al entrar en pantalla, una sola vez. Solo se oculta si hay JS; con reduced motion o al imprimir se ve sin animación | Hijos de `<RevealList>` |
 | `grain` | Textura de ruido tipo papel (`::before`), con opacidad `--grain-opacity` | Fondos de sección (crea su propio contexto de apilamiento) |
+| `doodle` | Mosaico de dibujos (`public/images/doodle.svg`) como máscara (`::before`), en `--line-strong` con opacidad `--doodle-opacity` | Fondo de todo lo que va después del hero |
 | `heading-display` | Anton, mayúsculas, peso 400 | Ver "Fuente display" |
 
 ### Colores neón de las cards de habilidades
