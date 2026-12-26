@@ -161,7 +161,7 @@ export const en = {
           "Weather for any city using the Open-Meteo API: current conditions, the next hours, 7 days and air quality, over a CSS-animated background that changes with the sky.",
         tech: ["React", "TypeScript", "Vite", "Storybook", "Open-Meteo API", "CSS animations"],
         repo: "https://github.com/Verlap/wheather-app",
-        demo: "https://wheater-app-gold.vercel.app",
+        demo: "https://weather-app-mmesa.vercel.app/",
         image: {
           src: "/images/projects/clima.png",
           alt: "Weather app showing clear skies in Tokyo at 13°, with the next 7 days, the next hours, the sun's arc and air quality.",
