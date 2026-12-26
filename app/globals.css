@@ -45,7 +45,6 @@
   --neon-glow: 28%;
   --neon-inner: 8%;
   --grain-opacity: 0.07;
-  --doodle-opacity: 0.2;
 }
 
 [data-theme="dark"] {
@@ -76,7 +75,6 @@
   --neon-glow: 55%;
   --neon-inner: 16%;
   --grain-opacity: 0.09;
-  --doodle-opacity: 0.2;
 }
 
 @theme inline {
@@ -266,36 +264,6 @@
     pointer-events: none;
     opacity: var(--grain-opacity);
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
-
-  /*
-   * Doodle wallpaper (ducks, raccoons, computers, code symbols, games) behind
-   * the content. The SVG is a mask, so the drawings take their color from the theme.
-   */
-  .doodle {
-    position: relative;
-    isolation: isolate;
-  }
-  .doodle::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    opacity: var(--doodle-opacity);
-    background-color: var(--line-strong);
-    mask: url("/images/doodle.svg") top center / 600px repeat;
-    transition: background-color 200ms ease;
-  }
-  @media (width >= 64rem) {
-    .doodle::before {
-      mask-size: 800px;
-    }
-  }
-  @media print {
-    .doodle::before {
-      display: none;
-    }
   }
 }
 
