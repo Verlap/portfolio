@@ -28,7 +28,7 @@ export function Projects({
 }) {
   return (
     <Section id="projects" heading={content.heading} intro={content.intro}>
-      <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid gap-6 md:grid-cols-2">
         {content.items.map((project) => {
           // The live demo comes first: it's what visitors can actually use.
           const links = [
@@ -63,7 +63,7 @@ export function Projects({
                         alt=""
                         width={1200}
                         height={750}
-                        sizes="(min-width: 1024px) 24rem, (min-width: 768px) 50vw, 100vw"
+                        sizes="(min-width: 1152px) 34rem, (min-width: 768px) 50vw, 100vw"
                         className="aspect-[16/10] w-full object-cover object-top motion-safe:transition-transform motion-safe:duration-300 group-hover:scale-[1.03]"
                       />
                     </a>
@@ -73,7 +73,7 @@ export function Projects({
                       alt={project.image.alt}
                       width={1200}
                       height={750}
-                      sizes="(min-width: 1024px) 24rem, (min-width: 768px) 50vw, 100vw"
+                      sizes="(min-width: 1152px) 34rem, (min-width: 768px) 50vw, 100vw"
                       className="aspect-[16/10] w-full border-b border-line object-cover object-top"
                     />
                   )
