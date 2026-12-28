@@ -160,7 +160,7 @@ export const es = {
         description:
           "El clima de cualquier ciudad con la API de Open-Meteo: ahora, próximas horas, 7 días y calidad del aire, sobre un fondo animado en CSS que cambia con el cielo.",
         tech: ["React", "TypeScript", "Vite", "Storybook", "Open-Meteo API", "CSS animations"],
-        repo: "https://github.com/Verlap/wheather-app",
+        repo: "https://github.com/Verlap/weather-app",
         demo: "https://weather-app-mmesa.vercel.app/",
         image: {
           src: "/images/projects/clima.png",
