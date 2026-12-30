@@ -2,9 +2,9 @@ import type { PortfolioContent } from "./types";
 
 export const es = {
   meta: {
-    title: "Maria Camila Mesa Rojas · Frontend Engineer",
+    title: "Maria Camila Mesa Rojas · Software Engineer",
     description:
-      "Frontend Engineer especializada en React, React Native y Next.js, que ahora también construye full stack con Python y FastAPI: interfaces accesibles, sistemas de diseño y arquitectura DDD. Desde Colombia, disponible para trabajo remoto.",
+      "Software Engineer enfocada en frontend con React, React Native y TypeScript: interfaces accesibles, probadas y fáciles de mantener. Desde Colombia, disponible para trabajo remoto.",
   },
   ui: {
     skipToContent: "Saltar al contenido",
@@ -22,9 +22,11 @@ export const es = {
     contact: "Contacto",
   },
   hero: {
-    title: "Frontend Engineer · React, React Native y Next.js · Python/FastAPI",
+    title: "Software Engineer · Frontend con React, React Native y TypeScript",
     valueProposition:
-      "Construyo interfaces en React accesibles y mantenibles, que escalan con el producto y con el equipo.",
+      "Construyo interfaces en React accesibles, probadas y fáciles de mantener a medida que el producto crece.",
+    support:
+      "Más de 5 años en aplicaciones en producción para salud, cumplimiento y gestión de propiedades, incluido trabajo remoto para empresas de EE. UU.",
     location: "Floridablanca, Santander, Colombia",
     availability: "Disponible para trabajo remoto · zonas horarias de EE. UU. y Europa",
     viewExperience: "Ver experiencia",
@@ -38,10 +40,9 @@ export const es = {
   about: {
     heading: "Sobre mí",
     paragraphs: [
-      "Soy frontend engineer con más de cinco años construyendo aplicaciones React en producción (React, React Native y Next.js) con TypeScript, incluido trabajo remoto para empresas de EE. UU. Soy autodidacta: aprendo con documentación oficial y proyectos prácticos desde 2019.",
-      "He liderado migraciones de Angular a React, construido librerías de componentes reutilizables y sistemas de diseño, y aplicado diseño orientado al dominio (DDD) en equipos Agile/Scrum. Me importan las pruebas y la accesibilidad, y ahora también construyo full stack con Python y FastAPI.",
-      "Uso a diario herramientas de desarrollo con IA (Cursor, Claude Code, GitHub Copilot) con un flujo que prioriza la planificación y las pruebas: planifico la estructura antes de implementar, escribo y valido las pruebas primero, y mantengo el lint y el tipado estricto en CI.",
-      "Hablo español (nativo) e inglés (B2 alto, EF SET 60/100), y estoy aprendiendo catalán (A2).",
+      "Soy Software Engineer enfocada en frontend, con más de cinco años construyendo aplicaciones en producción con React, React Native y Next.js. Mi punto más fuerte es mejorar productos que ya existen: pasar pantallas de Angular y jQuery a React, y hacer crecer librerías de componentes en las que todo el equipo pueda confiar.",
+      "En un equipo, soy la que nota lo que falta. Busco la causa antes de cambiar algo y aviso cuando algo se puede mejorar. En las revisiones de código soy directa: digo qué hay que cambiar, propongo una solución y pregunto por qué se eligió ese camino.",
+      "Soy autodidacta y ahora estoy ampliando hacia full stack con Python y FastAPI. Busco un equipo remoto que valore los procesos claros, la revisión de código y la calidad a largo plazo. Hablo español (nativo) e inglés (B2 alto).",
     ],
   },
   experience: {
@@ -54,12 +55,9 @@ export const es = {
         start: "2025-08",
         end: "2026-08",
         highlights: [
-          "Migré cerca del 70% de los componentes de la plataforma de Angular a React, reduciendo el tiempo de desarrollo por ticket y el consumo de tokens de las herramientas de IA del equipo.",
-          "Lideré de principio a fin la migración del módulo Partner Command Center de Angular a React, mejorando el rendimiento y la mantenibilidad con una arquitectura modular basada en DDD.",
-          "Entregué una pestaña GRC (Governance, Risk & Compliance) en la vista principal multi-tenant que reúne en un solo lugar las tareas pendientes, auditorías y documentos de cada cliente, con proyecciones de crecimiento en cumplimiento, recomendaciones por cliente y un ranking de los mejores clientes por cumplimiento.",
-          "Mantuve y evolucioné la librería interna de componentes, documentándolos y probándolos de forma aislada con Storybook para mantener coherente el sistema de diseño.",
-          "Construí y mantuve la suite de pruebas automatizadas (unitarias con Jest, end-to-end con Karate) que valida cada despliegue a staging y producción.",
-          "Usé Cursor y Claude Code a diario para analizar bugs de producción e implementar y migrar módulos y componentes reutilizables.",
+          "Lideré de principio a fin la migración del Partner Command Center de Angular a React, con una arquitectura modular basada en DDD.",
+          "Migré cerca del 70% de los componentes de la plataforma y mantuve la librería compartida documentada en Storybook.",
+          "Construí y mantuve las pruebas en Jest y Karate que validan cada despliegue.",
         ],
       },
       {
@@ -69,10 +67,9 @@ export const es = {
         start: "2024-04",
         end: "2025-05",
         highlights: [
-          "Construí la aplicación de una sola página de la startup y una aplicación web para un proyecto de investigación sobre cáncer con React, Next.js y TypeScript, con estilos en Bootstrap y Sass a partir de diseños en Figma.",
-          "Desarrollé herramientas internas, entre ellas una app de mensajes de video tipo Loom y un generador de presupuestos de proyectos que produce cotizaciones imprimibles en PDF.",
-          "Trabajé en plataformas de gestión de propiedades e inquilinos con chat en tiempo real sobre WebSockets, notificaciones y pagos con Stripe, integrados mediante APIs REST.",
-          "Apliqué prácticas DevOps (contenedores con Docker y orquestación con Kubernetes) para la integración y el despliegue continuos en AWS.",
+          "Construí una aplicación web para un proyecto de investigación sobre cáncer con React, Next.js y TypeScript.",
+          "Trabajé en plataformas de gestión de propiedades con chat en tiempo real y pagos con Stripe.",
+          "Creé una herramienta interna de mensajes de video tipo Loom.",
         ],
       },
       {
@@ -82,10 +79,8 @@ export const es = {
         start: "2022-09",
         end: "2024-05",
         highlights: [
-          "Líder técnica principal de la renovación UI/UX de SIIS, plataforma de salud usada por cerca del 70% de las clínicas en Colombia y otras en Ecuador: definí decisiones de arquitectura frontend y modernicé interfaces heredadas en jQuery/PHP con React.",
-          "Reconstruí por completo la autenticación, el layout principal y el menú de navegación de módulos, y modernicé pantallas como el agendamiento de citas y la vista del médico.",
-          "Construí reportes de agendamiento de citas analizando la estructura de la base de datos PostgreSQL y relacionando datos de distintas tablas con SQL.",
-          "Trabajé con stakeholders de producto en salud para convertir requisitos de flujos clínicos en interfaces intuitivas.",
+          "Líder técnica de la renovación de la interfaz de SIIS, una plataforma de salud, de jQuery/PHP a React.",
+          "Reconstruí la autenticación, el layout principal y la navegación, y modernicé el agendamiento de citas y la vista del médico.",
         ],
       },
       {
@@ -95,58 +90,68 @@ export const es = {
         start: "2021-04",
         end: "2024-12",
         highlights: [
-          "Construí una app móvil multiplataforma con React Native y Expo, y una aplicación web de una sola página, a medio tiempo junto con roles de tiempo completo.",
-          "Implementé lectura OCR de documentos de identidad para autocompletar los datos en el registro, e integré pagos por transferencia bancaria ACH en la app móvil.",
-          "Añadí mapas interactivos con rutas entre ubicaciones usando librerías de mapas de terceros para React Native, antes de que existieran soluciones nativas.",
+          "Construí una app en React Native y Expo con lectura de documentos de identidad (OCR) para autocompletar el registro, y pagos bancarios ACH.",
         ],
       },
     ],
   },
   skills: {
     heading: "Habilidades",
-    intro: "Herramientas y prácticas que uso a diario.",
+    intro: "Las herramientas que mejor manejo y, en pequeño, otras con las que he trabajado.",
+    alsoLabel: "También he trabajado con",
     groups: [
       {
         title: "Lenguajes y frameworks",
-        items: ["JavaScript", "TypeScript", "React", "Next.js", "Angular", "React Native", "Expo", "Redux", "TanStack Query", "Zod"],
-      },
-      {
-        title: "Backend, bases de datos y APIs",
-        items: ["Python", "PHP", "FastAPI", "Pydantic v2", "SQLAlchemy 2", "PostgreSQL", "SQL", "Alembic", "REST", "OpenAPI", "WebSockets"],
+        items: ["React", "TypeScript", "JavaScript", "React Native", "Next.js", "Expo", "Redux Toolkit"],
+        also: ["Angular", "TanStack Query", "Zod", "Vite"],
       },
       {
         title: "UI y estilos",
-        items: ["Tailwind CSS", "Material UI", "Bootstrap", "Sass", "styled-components", "Storybook", "HTML5", "CSS3", "Figma"],
-      },
-      {
-        title: "Testing y calidad",
-        items: ["Jest", "Vitest", "React Testing Library", "MSW", "Karate", "pytest", "ESLint", "ruff", "mypy (strict)"],
+        items: ["Sistemas de diseño", "Tailwind CSS", "Material UI", "Bootstrap", "Sass", "styled-components", "Storybook", "HTML5", "CSS3", "Figma"],
       },
       {
         title: "Accesibilidad",
         items: ["WCAG", "ARIA live regions", "Gestión del foco", "HTML semántico", "axe", "NVDA"],
       },
       {
-        title: "Desarrollo asistido por IA",
-        items: ["Claude Code", "Cursor", "GitHub Copilot", "Gemini API"],
+        title: "Testing",
+        items: ["Jest", "React Testing Library", "Vitest", "Karate"],
+        also: ["MSW", "pytest", "ESLint", "ruff", "mypy (strict)"],
       },
       {
-        title: "Arquitectura y DevOps",
-        items: ["DDD", "Sistemas de diseño", "AWS", "Docker", "Kubernetes", "GitHub Actions CI/CD", "Vite", "Git", "OCR"],
+        title: "Backend",
+        items: ["Python", "FastAPI", "REST", "PostgreSQL", "SQL", "Docker"],
+        also: ["WebSockets", "OpenAPI", "Pydantic v2", "SQLAlchemy 2", "Alembic", "PHP"],
+      },
+      {
+        title: "Arquitectura y flujo de trabajo",
+        items: ["DDD", "Git", "GitHub", "GitLab", "CI/CD"],
+        also: ["AWS", "Kubernetes", "GitHub Actions"],
+      },
+      {
+        title: "Desarrollo asistido por IA",
+        items: ["Claude Code", "Cursor", "GitHub Copilot", "Gemini API"],
       },
     ],
   },
   projects: {
     heading: "Proyectos",
-    intro: "Cosas que he construido y las tecnologías detrás de ellas.",
+    intro: "De cada proyecto: el problema, una decisión y el resultado.",
+    problemLabel: "Problema",
+    decisionLabel: "Decisión",
+    resultLabel: "Resultado",
     techLabel: "Tecnologías",
     codeLabel: "Código",
     demoLabel: "Demo",
+    inProgressLabel: "En desarrollo",
     items: [
       {
         title: "ClinicFlow",
-        description:
-          "Agenda de citas médicas: backend en FastAPI + DDD sobre PostgreSQL que impide citas duplicadas, y un frontend en React accesible.",
+        problem: "Las clínicas pierden tiempo y confianza cuando dos pacientes reciben el mismo horario.",
+        decision:
+          "La regla vive en PostgreSQL, así que las citas que se cruzan se rechazan aunque dos solicitudes lleguen a la vez.",
+        result:
+          "Una app full stack funcionando, con un frontend accesible en React, un backend en FastAPI y más de 900 pruebas automatizadas.",
         tech: ["FastAPI", "PostgreSQL", "DDD", "React", "TypeScript", "TanStack Query"],
         repo: "https://github.com/Verlap/ClinicFlow",
         demo: "https://clinic-flow-seven-jade.vercel.app",
@@ -157,9 +162,12 @@ export const es = {
       },
       {
         title: "Clima",
-        description:
-          "El clima de cualquier ciudad con la API de Open-Meteo: ahora, próximas horas, 7 días y calidad del aire, sobre un fondo animado en CSS que cambia con el cielo.",
-        tech: ["React", "TypeScript", "Vite", "Storybook", "Open-Meteo API", "CSS animations"],
+        problem: "Mostrar muchos datos del clima sin que cueste leerlos.",
+        decision:
+          "Componentes pequeños documentados en Storybook y un fondo en CSS que cambia con el cielo.",
+        result:
+          "El clima actual, las próximas horas, 7 días y la calidad del aire de cualquier ciudad, en una sola pantalla.",
+        tech: ["React", "TypeScript", "Vite", "Vitest", "Storybook", "Open-Meteo API", "CSS animations"],
         repo: "https://github.com/Verlap/weather-app",
         demo: "https://weather-app-mmesa.vercel.app/",
         image: {
@@ -167,12 +175,27 @@ export const es = {
           alt: "App de clima mostrando Tokio despejado a 13°, con los próximos 7 días, las próximas horas, el arco del sol y la calidad del aire.",
         },
       },
+      {
+        title: "LearnLoop",
+        inProgress: true,
+        problem: "Cuesta confiar en un resumen hecho con IA si no ves de dónde salió cada idea.",
+        decision:
+          "La idea principal y los temas enlazan a su fuente, con el material original al lado. Construida escribiendo las pruebas primero.",
+        result:
+          "Los resúmenes desde PDF, DOCX o texto ya funcionan. Los quizzes, las flashcards y la programación de repasos vienen después.",
+        tech: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "Gemini API", "Docker"],
+        repo: "https://github.com/Verlap/learnloop",
+        image: {
+          src: "/images/projects/learnloop.png",
+          alt: "Estudio sobre la fotosíntesis en LearnLoop, en inglés: la idea principal y los temas con enlaces a su fuente, el inicio de un resumen breve y el material original al lado.",
+        },
+      },
     ],
   },
   contact: {
     heading: "Contacto",
     intro:
-      "Estoy abierta a roles frontend remotos y colaboraciones. La mejor forma de contactarme es por correo.",
+      "¿Buscas a alguien que cuide los detalles? Estoy abierta a roles frontend remotos. La mejor forma de contactarme es por correo.",
     emailLabel: "Correo",
     copyEmail: "Copiar correo",
     emailCopied: "Copiado",

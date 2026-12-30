@@ -8,9 +8,17 @@ export type SectionId =
   | "projects"
   | "contact";
 
+/** Plain text, or text mixed with links. */
+export type RichText = string | (string | { text: string; href: string })[];
+
 export interface Project {
   title: string;
-  description: string;
+  /** Shows an "in progress" tag next to the title. */
+  inProgress?: boolean;
+  /** The story of the project: what was wrong, one key choice and what came out of it. */
+  problem: string;
+  decision: string;
+  result: string;
   tech: string[];
   /** Source code URL. */
   repo?: string;
@@ -32,7 +40,10 @@ export interface ExperienceItem {
 
 export interface SkillGroup {
   title: string;
+  /** Main skills. */
   items: string[];
+  /** Secondary skills, shown smaller at the bottom of the card. */
+  also?: string[];
 }
 
 export interface PortfolioContent {
@@ -52,6 +63,8 @@ export interface PortfolioContent {
   hero: {
     title: string;
     valueProposition: string;
+    /** One line of proof under the value proposition. */
+    support: string;
     location: string;
     availability: string;
     viewExperience: string;
@@ -64,7 +77,7 @@ export interface PortfolioContent {
   };
   about: {
     heading: string;
-    paragraphs: string[];
+    paragraphs: RichText[];
   };
   experience: {
     heading: string;
@@ -73,14 +86,20 @@ export interface PortfolioContent {
   skills: {
     heading: string;
     intro: string;
+    /** Names the secondary skills of each card for screen readers. */
+    alsoLabel: string;
     groups: SkillGroup[];
   };
   projects: {
     heading: string;
     intro: string;
+    problemLabel: string;
+    decisionLabel: string;
+    resultLabel: string;
     techLabel: string;
     codeLabel: string;
     demoLabel: string;
+    inProgressLabel: string;
     items: Project[];
   };
   contact: {

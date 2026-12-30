@@ -39,6 +39,15 @@
   --warning: #8a5a12;
   --error: #a8322d;
 
+  /* Skill cards: one distinct color per card, in order */
+  --skill-1: #a64b2a;
+  --skill-2: #1f7378;
+  --skill-3: #a87608;
+  --skill-4: #6f3f7d;
+  --skill-5: #5f6b2f;
+  --skill-6: #36609a;
+  --skill-7: #b83a63;
+
   --focus-ring: 0 0 0 2px var(--surface), 0 0 0 4px var(--primary);
 
   /* Neon glow strength: subtle on cream so it doesn't muddy the page. */
@@ -71,6 +80,15 @@
   --success: #7bd389;
   --warning: #e6c15a;
   --error: #f08a7e;
+
+  /* Skill cards: one distinct color per card, in order */
+  --skill-1: #5ecf94;
+  --skill-2: #b79cf5;
+  --skill-3: #d3e56a;
+  --skill-4: #f2ac4e;
+  --skill-5: #5fb9ee;
+  --skill-6: #f4806f;
+  --skill-7: #f08fc8;
 
   --neon-glow: 55%;
   --neon-inner: 16%;

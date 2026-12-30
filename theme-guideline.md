@@ -100,13 +100,17 @@ Combinaciones de tokens listas para usar. Las utilidades de Tailwind escritas al
 | `heading-display` | Anton, mayúsculas, peso 400 | Ver "Fuente display" |
 
 ### Colores neón de las cards de habilidades
-Rotan en este orden y siguen el tema activo:
+Un color distinto por card, en este orden (claro / oscuro):
 
-1. `--primary` (terracota / menta)
-2. `--secondary` (olivo / musgo)
-3. `--accent` (ocre / lima)
-4. `--success`
-5. `--warning`
+1. `--skill-1`: terracota / menta (`#A64B2A` / `#5ECF94`)
+2. `--skill-2`: petróleo / lavanda (`#1F7378` / `#B79CF5`)
+3. `--skill-3`: mostaza / lima (`#A87608` / `#D3E56A`)
+4. `--skill-4`: ciruela / ámbar (`#6F3F7D` / `#F2AC4E`)
+5. `--skill-5`: olivo / cielo (`#5F6B2F` / `#5FB9EE`)
+6. `--skill-6`: azul / coral (`#36609A` / `#F4806F`)
+7. `--skill-7`: frambuesa / rosa (`#B83A63` / `#F08FC8`)
+
+Solo se usan en los bordes y el brillo, no en texto.
 
 Para otro elemento: `className="card neon"` con `style={{ "--neon": "var(--secondary)" }}`.
 

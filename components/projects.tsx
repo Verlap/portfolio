@@ -37,6 +37,11 @@ export function Projects({
           ].filter((link): link is { href: string; label: string } =>
             Boolean(link.href),
           );
+          const story = [
+            { label: content.problemLabel, text: project.problem },
+            { label: content.decisionLabel, text: project.decision },
+            { label: content.resultLabel, text: project.result },
+          ];
           const imageHref = project.demo ?? project.repo;
 
           return (
@@ -80,13 +85,25 @@ export function Projects({
                 ) : null}
 
                 <div className="flex flex-1 flex-col p-5">
-                  <h3 className="text-xl font-semibold">{project.title}</h3>
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <h3 className="text-xl font-semibold">{project.title}</h3>
+                    {project.inProgress ? (
+                      <span className="tag">{content.inProgressLabel}</span>
+                    ) : null}
+                  </div>
                   {project.image && imageHref ? (
                     <p className="sr-only">{project.image.alt}</p>
                   ) : null}
-                  <p className="mt-1 text-small text-ink-soft">
-                    {project.description}
-                  </p>
+                  <dl className="mt-2 space-y-2 text-small text-ink-soft">
+                    {story.map(({ label, text }) => (
+                      <div key={label}>
+                        <dt className="inline font-semibold text-ink">
+                          {label}:
+                        </dt>{" "}
+                        <dd className="inline">{text}</dd>
+                      </div>
+                    ))}
+                  </dl>
 
                   <ul
                     aria-label={content.techLabel}
