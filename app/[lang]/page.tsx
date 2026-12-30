@@ -22,7 +22,7 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
       <SiteHeader locale={lang} content={content} />
       <main id="main" tabIndex={-1} className="flex-1 focus:outline-none">
         <Hero content={content} />
-        <About content={content.about} />
+        <About content={content.about} ui={content.ui} />
         <Experience locale={lang} content={content.experience} />
         <Skills content={content.skills} />
         <Projects content={content.projects} ui={content.ui} />

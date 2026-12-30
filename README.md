@@ -2,6 +2,12 @@
 
 Single-page portfolio in English (`/en`) and Spanish (`/es`), built with Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS v4. Dependencies are managed with [Bun](https://bun.sh).
 
+**Live site: [mmesa.vercel.app](https://mmesa.vercel.app/en)** ([English](https://mmesa.vercel.app/en) · [Español](https://mmesa.vercel.app/es))
+
+| Light | Dark | Mobile |
+| --- | --- | --- |
+| <img src="docs/screenshots/light.png" alt="Home page in the light theme, in English" width="380"> | <img src="docs/screenshots/dark.png" alt="Home page in the dark theme, in English" width="380"> | <img src="docs/screenshots/mobile.png" alt="Home page on a phone, in Spanish" width="150"> |
+
 ## Commands
 
 Requires Node.js 20.9 or later (Next.js 16) and Bun.
@@ -12,7 +18,10 @@ bun dev          # dev server at http://localhost:3000
 bun run build    # production build (both languages are prerendered)
 bun run start    # serve the production build
 bun run lint     # ESLint
+bun run typecheck # generate the route types and run tsc
 ```
+
+CI (`.github/workflows/ci.yml`) runs lint, the type check and the build on every pull request and on pushes to `main`.
 
 Visiting `/` redirects to `/en` or `/es`, depending on the browser's language (`proxy.ts`).
 
@@ -23,7 +32,7 @@ Visiting `/` redirects to `/en` or `/es`, depending on the browser's language (`
 | Hero: name, title, value proposition, photo and the actions (view experience, contact, download CV) | `#top` | `components/hero.tsx` |
 | About | `#about` | `components/about.tsx` |
 | Experience timeline, revealed in order as it scrolls into view (once) | `#experience` | `components/experience.tsx` |
-| Skills, one card per group with a neon border | `#skills` | `components/skills.tsx` |
+| Skills, as cards with a neon border: the main ones as filled chips, the secondary ones as smaller outlined chips | `#skills` | `components/skills.tsx` |
 | Projects and the technologies behind them | `#projects` | `components/projects.tsx` |
 | Contact: email, LinkedIn and GitHub | `#contact` | `components/contact.tsx` |
 
@@ -62,8 +71,9 @@ All text lives in `content/`. You don't need to touch the components to change t
 
 - **Language files** are type-checked against `PortfolioContent`. If you add a key to one language and forget the other, the build fails.
 - **Experience** entries have a company, a location (for example `"Houston, TX (Remote)"`), a role, start and end dates and highlights. Dates use the `YYYY-MM` format (for example `"2025-08"`), and the page shows them as "Aug 2025" in English and "ago 2025" in Spanish.
-- **Skills** are groups with a title and a list of items. Card colors rotate through the theme colors in order.
-- **Projects** live under `projects.items`. Each one has a title, a short description, its technologies, optional `repo` / `demo` links and an optional screenshot (`image`, stored in `public/images/projects/`) that links to the demo. Cards show it cropped to 16:10 from the top, so keep the important part centered and near the top.
+- **About** paragraphs are plain text, or a list that mixes text and `{ text, href }` links.
+- **Skills** live under `skills.groups`. Each card has a title, its main skills (`items`) and optional secondary ones (`also`), shown smaller at the bottom. Each card gets its own color (`--skill-1` to `--skill-7` in `app/globals.css`), in order.
+- **Projects** live under `projects.items`. Each one has a title, an optional `inProgress` flag that shows a tag, its story (`problem`, `decision`, `result`), its technologies, optional `repo` / `demo` links and an optional screenshot (`image`, stored in `public/images/projects/`) that links to the demo. Cards show it cropped to 16:10 from the top, so keep the important part centered and near the top.
 - **CV:** one PDF per language in `public/cv/` (`CV_Maria_Mesa_Rojas_EN.pdf` and `CV_Maria_Mesa_Rojas_ES.pdf`). Each language file points to its own in `hero.cv`. The old single-CV path, `/cv/CV_Maria_Mesa_Rojas.pdf`, redirects to the English one (see `next.config.ts`).
 - **Hero photo:** `public/images/maria-camila.png`, a cut-out PNG with a transparent background. Its alt text is `hero.photoAlt` in each language file.
 

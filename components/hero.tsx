@@ -57,6 +57,9 @@ export function Hero({ content }: { content: PortfolioContent }) {
           <p className="mt-4 max-w-sm text-ink-soft text-pretty lg:ml-auto">
             {hero.valueProposition}
           </p>
+          <p className="mt-3 max-w-sm text-small text-ink-muted text-pretty lg:ml-auto">
+            {hero.support}
+          </p>
         </div>
 
         {/* c: actions. The only primary button of the view. */}
